@@ -194,13 +194,6 @@ function renderDashboard() {
                     <span class="quick-access-badge warning">${stats.demandesEnAttente}</span>
                 </div>
 
-                <div class="quick-access-card" onclick="navigateTo('matching')">
-                    <div class="quick-access-icon" style="background: linear-gradient(135deg, #8b5cf6, #a78bfa);">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <span class="quick-access-label">Matching</span>
-                </div>
-
                 <div class="quick-access-card" onclick="navigateTo('clients')">
                     <div class="quick-access-icon" style="background: linear-gradient(135deg, #2563eb, #3b82f6);">
                         <i class="fas fa-users"></i>
